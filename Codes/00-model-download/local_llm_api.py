@@ -51,7 +51,7 @@ async def lifespan(app: FastAPI):
     
     # 启动时加载模型
     print("正在加载模型...")
-    local_model_path = "Qwen/Qwen2___5-1___5B"  # 根据实际情况调整路径
+    local_model_path = "/workspace/Qwen/Qwen2.5-1.5B-Instruct" # 根据实际情况调整路径
     
     try:
         model = AutoModelForCausalLM.from_pretrained(
